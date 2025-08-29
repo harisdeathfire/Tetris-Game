@@ -1,0 +1,7 @@
+﻿  Block.cpp
+C:\Users\haris\Downloads\tetris\tetris\tetris\Block.cpp(57,38): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  Game.cpp
+  grid.cpp
+C:\Users\haris\Downloads\tetris\tetris\tetris\grid.cpp(90,29): warning C4553: '==': result of expression not used; did you intend '='?
+  Generating Code...
+  tetris.vcxproj -> C:\Users\haris\Downloads\tetris\tetris\x64\Debug\tetris.exe
